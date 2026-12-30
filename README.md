@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/nightfall.svg">
-  <img width="100%" src="./assets/midnight.svg" alt="Shivendra Kirar · Software developer · C++, Python and applied AI. White to move, mate in two. The position and hints are below.">
+  <source media="(max-width: 600px)" srcset="./assets/nightfall-mate2.svg">
+  <img width="100%" src="./assets/midnight-mate2.svg" alt="Shivendra Kirar · Software developer · C++, Python and applied AI. White to move, mate in two. The position and hints are below.">
 </picture>
 
 I’m Shivendra. I build backend systems in Python and a chess engine in C++. If you like puzzles, try the one above before you scroll.
