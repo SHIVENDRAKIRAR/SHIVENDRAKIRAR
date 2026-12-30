@@ -82,9 +82,20 @@ Ask questions about a CSV and a PDF together. Verify each answer against the SQL
 
 ## More projects
 
+- **[StreamTips](https://github.com/SHIVENDRAKIRAR/StreamTips)** · Turn confirmed Razorpay tips into live OBS alerts over WebSockets.
 - **[Sinly · URL Shortener](https://github.com/SHIVENDRAKIRAR/url-shortener)** · Shorten links, set expiry dates, generate QR codes and track clicks.
 - **[YouTube Shorts Bot](https://github.com/SHIVENDRAKIRAR/ytbot)** · Turn a topic into a narrated, captioned Short and publish it to YouTube.
 - **[Hiver Support Agent](https://github.com/SHIVENDRAKIRAR/hiver-support-agent)** · Draft replies from similar resolved tickets and flag requests for human review.
+
+## GitHub activity
+
+![GitHub stats including contributions, active days, longest streak, public repositories, stars and primary languages](./assets/stats.svg)
+
+### Contribution snake
+
+![An animated mint and violet snake collects the squares on my public GitHub contribution calendar](./assets/snake.svg)
+
+<sub>Activity covers the past year on my public calendar. Stars and languages count original public repositories. [How I drew the graphics](https://github.com/SHIVENDRAKIRAR/SHIVENDRAKIRAR/blob/main/scripts/activity.mjs)</sub>
 
 ## Inside the builds
 
@@ -142,7 +153,13 @@ That still leaves **11 mistakes** in a small sample. The agent drafts a reply us
 
 [Read the evaluation](https://github.com/SHIVENDRAKIRAR/hiver-support-agent/blob/main/reports/report.md) · [See the conversation filter](https://github.com/SHIVENDRAKIRAR/hiver-support-agent/blob/main/src/retrieval.py#L243-L251)
 
-## Two small design decisions
+## Three small design decisions
+
+### Two simultaneous tips, one alert at a time
+
+In [StreamTips](https://github.com/SHIVENDRAKIRAR/StreamTips), two viewers can tip at the same moment. The OBS overlay queues the second alert until the first animation finishes. If Razorpay delivers the same event twice, the server ignores the duplicate.
+
+[See the alert queue](https://github.com/SHIVENDRAKIRAR/StreamTips/blob/main/frontend/overlay.html#L124-L143) · [Trace the webhook](https://github.com/SHIVENDRAKIRAR/StreamTips/blob/main/app/routers/webhooks.py#L36-L64)
 
 ### One set of scenes, two Shorts
 
