@@ -87,6 +87,13 @@ Ask questions about a CSV and a PDF together. Verify each answer against the SQL
 - **[YouTube Shorts Bot](https://github.com/SHIVENDRAKIRAR/ytbot)** · Turn a topic into a narrated, captioned Short and publish it to YouTube.
 - **[Hiver Support Agent](https://github.com/SHIVENDRAKIRAR/hiver-support-agent)** · Draft replies from similar resolved tickets and flag requests for human review.
 
+## Tech stack
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
+  <img width="100%" src="./assets/stack.svg" alt="C++, Python, JavaScript, FastAPI, Git, GitHub Actions, PostgreSQL, Redis, SQLite, DuckDB, Ollama and FFmpeg">
+</picture>
+
 ## GitHub activity
 
 ![GitHub stats including contributions, active days, longest streak, public repositories, stars and primary languages](https://raw.githubusercontent.com/SHIVENDRAKIRAR/SHIVENDRAKIRAR/profile-art/stats.svg)
