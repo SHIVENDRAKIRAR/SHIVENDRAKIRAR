@@ -89,13 +89,13 @@ Ask questions about a CSV and a PDF together. Verify each answer against the SQL
 
 ## GitHub activity
 
-![GitHub stats including contributions, active days, longest streak, public repositories, stars and primary languages](./assets/stats.svg)
+![GitHub stats including contributions, active days, longest streak, public repositories, stars and primary languages](https://raw.githubusercontent.com/SHIVENDRAKIRAR/SHIVENDRAKIRAR/profile-art/stats.svg)
 
 ### Contribution snake
 
-![An animated mint and violet snake collects the squares on my public GitHub contribution calendar](./assets/snake.svg)
+![An animated mint and violet snake collects the squares on my public GitHub contribution calendar](https://raw.githubusercontent.com/SHIVENDRAKIRAR/SHIVENDRAKIRAR/profile-art/snake.svg)
 
-<sub>Activity covers the past year on my public calendar. Stars and languages count original public repositories. [How I drew the graphics](https://github.com/SHIVENDRAKIRAR/SHIVENDRAKIRAR/blob/main/scripts/activity.mjs)</sub>
+<sub>Activity covers the past year on my public calendar. Stars and languages count original public repositories. [How the graphics update](https://github.com/SHIVENDRAKIRAR/SHIVENDRAKIRAR/blob/main/scripts/activity.mjs)</sub>
 
 ## Inside the builds
 

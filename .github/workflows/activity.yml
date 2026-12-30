@@ -1,0 +1,40 @@
+name: Midnight activity
+
+on:
+  schedule:
+    - cron: '27 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/activity.mjs'
+      - '.github/workflows/activity.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-art
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read renderer and previous artwork
+        run: |
+          git clone --quiet --depth=1 --branch profile-art "https://github.com/$GITHUB_REPOSITORY.git" art
+          git -C art fetch --quiet --depth=1 origin "$GITHUB_SHA"
+          git -C art show FETCH_HEAD:scripts/activity.mjs > activity.mjs
+      - name: Draw public GitHub stats and contribution snake
+        run: node activity.mjs art
+      - name: Publish changed SVGs on the artwork branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: art
+        run: |
+          git add -- stats.svg snake.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh public activity graphics"
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:profile-art
