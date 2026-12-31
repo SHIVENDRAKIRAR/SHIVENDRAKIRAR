@@ -5,6 +5,8 @@
 
 I’m Shivendra. I build backend systems in Python and a chess engine in C++. If you like puzzles, try the one above before you scroll.
 
+**[Resume (PDF) ↗](https://drive.google.com/file/d/1vhgNhOKt7W83p9o9L_wVsFSvxyRYtMtC/view?usp=sharing)**
+
 **White to move · Mate in two** &nbsp; [Play the position on Lichess ↗](https://lichess.org/analysis/standard/8/1N2N3/2r5/3qp2R/QP2kp1K/5R2/6B1/6B1_w_-_-_0_1)
 
 <details>
